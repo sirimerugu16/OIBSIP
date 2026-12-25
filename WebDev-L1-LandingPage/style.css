@@ -1,0 +1,184 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff8f5;
+    color: #4a3038;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #ffffff;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #c45b78;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #4a3038;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #c45b78;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+}
+
+.hero-content {
+    color: white;
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #c45b78;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #963b57;
+    transform: translateY(-3px);
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    padding: 75px 10%;
+    background-color: #fff8f5;
+}
+
+.about h2,
+.categories h2,
+.contact h2,
+.newsletter h2 {
+    font-size: 32px;
+    color: #c45b78;
+    margin-bottom: 20px;
+}
+
+.about p,
+.contact p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Category Sections */
+.categories {
+    text-align: center;
+    padding: 70px 8%;
+    background-color: #fce9e8;
+}
+
+.section-text {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #75545d;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: white;
+    padding: 18px;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Category Images */
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    color: #c45b78;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.card p {
+    line-height: 1.6;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.card-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #c45b78;
+    color: white;
+    padding: 10px 20
